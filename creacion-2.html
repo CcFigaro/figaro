@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Qué tal si hablamos de amor? — FIGARÓ</title>
+<meta name="description" content="Poema narrativo sobre la memoria, la conciencia, el aprendizaje y las formas en que el amor nos transforma.">
+<meta name="author" content="Juan Ernesto Carlos">
+<meta name="theme-color" content="#1B3A2F">
+<link rel="icon" href="favicon.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="favicon.jpg">
+<link rel="canonical" href="https://ccfigaro.github.io/figaro/creacion-2.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FIGARÓ">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="¿Qué tal si hablamos de amor?">
+<meta property="og:description" content="Poema narrativo sobre la memoria, la conciencia, el aprendizaje y las formas en que el amor nos transforma.">
+<meta property="og:url" content="https://ccfigaro.github.io/figaro/creacion-2.html">
+<meta property="og:image" content="https://ccfigaro.github.io/figaro/que-tal-si-hablamos-de-amor.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --verde: #1B3A2F; --verde-cl: #2C5A47;
+    --negro: #0A0A0A; --blanco: #FFFFFF;
+    --crema: #F5F3EE; --gris: #6B6B6B; --gris-cl: #E0E0E0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: var(--crema); color: var(--negro); line-height: 1.6;
+  }
+  header {
+    background: var(--negro); color: var(--blanco);
+    padding: 24px 40px; display: flex; align-items: center; gap: 20px;
+  }
+  .foto-perfil {
+    width: 68px; height: 68px; border-radius: 50%;
+    object-fit: cover; border: 2px solid var(--verde-cl); flex-shrink: 0;
+  }
+  .titulo-blog {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 42px; letter-spacing: 4px; font-weight: 700;
+  }
+  .titulo-blog span { color: var(--verde-cl); }
+  nav {
+    background: var(--verde); padding: 0 40px;
+    display: flex; flex-wrap: wrap; border-bottom: 3px solid var(--negro);
+  }
+  nav a {
+    color: var(--blanco); text-decoration: none; padding: 16px 22px;
+    font-family: sans-serif; font-size: 14px; letter-spacing: 2px;
+    text-transform: uppercase; transition: background 0.2s;
+  }
+  nav a:hover, nav a.activo { background: var(--negro); }
+  .contenedor { max-width: 1000px; margin: 0 auto; padding: 0 40px; }
+  .migas {
+    font-family: sans-serif; font-size: 12px; letter-spacing: 1px;
+    padding: 30px 0 0;
+  }
+  .migas a { color: var(--verde); text-decoration: none; }
+  .migas a:hover { text-decoration: underline; }
+  .migas span { color: var(--gris); }
+  article {
+    background: var(--blanco); border-top: 4px solid var(--negro);
+    margin: 24px 0 40px; overflow: hidden;
+  }
+  .portada-poema { background: var(--negro); text-align: center; }
+  .portada-poema img {
+    display: block; width: auto; max-width: 100%; height: auto;
+    max-height: 72vh; margin: 0 auto; object-fit: contain;
+  }
+  .cuerpo-poema { padding: 48px 56px 56px; }
+  .etiqueta {
+    display: inline-block; background: var(--verde); color: var(--blanco);
+    font-family: sans-serif; font-size: 10px; letter-spacing: 3px;
+    text-transform: uppercase; padding: 6px 14px; margin-bottom: 22px;
+  }
+  h1.titulo-poema {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 40px; line-height: 1.2; color: var(--negro); margin-bottom: 18px;
+  }
+  .meta-poema {
+    font-family: sans-serif; font-size: 12.5px; color: var(--gris);
+    letter-spacing: 1px; padding-bottom: 26px; margin-bottom: 34px;
+    border-bottom: 1px solid var(--gris-cl);
+  }
+  .poema {
+    max-width: 620px; margin: 0 auto;
+    font-size: 18px; line-height: 1.85; color: #222;
+  }
+  .poema p { margin-bottom: 28px; }
+  .poema p:last-child { margin-bottom: 0; }
+  .volver {
+    display: inline-block; margin: 0 0 60px; font-family: sans-serif;
+    font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--verde); text-decoration: none;
+  }
+  .volver:hover { color: var(--negro); }
+  footer {
+    background: var(--negro); color: var(--blanco);
+    text-align: center; padding: 36px 20px; margin-top: 60px;
+  }
+  .redes {
+    display: flex; justify-content: center; gap: 22px;
+    margin-bottom: 20px; flex-wrap: wrap;
+  }
+  .redes a {
+    color: var(--blanco); text-decoration: none; font-family: sans-serif;
+    font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+    border: 1px solid var(--verde-cl); padding: 8px 16px; transition: background 0.2s;
+  }
+  .redes a:hover { background: var(--verde); }
+  footer .copy {
+    font-size: 13px; color: #999; font-family: sans-serif; letter-spacing: 1px;
+  }
+  @media (max-width: 800px) {
+    .titulo-blog { font-size: 30px; letter-spacing: 2px; }
+    header { padding: 20px; gap: 14px; }
+    .foto-perfil { width: 54px; height: 54px; }
+    nav { padding: 0 10px; }
+    nav a { padding: 12px 14px; font-size: 12px; }
+    .contenedor { padding: 0 20px; }
+    .cuerpo-poema { padding: 30px 22px 36px; }
+    h1.titulo-poema { font-size: 28px; }
+    .poema { font-size: 16.5px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="mi-foto.jpg" alt="Retrato de Juan Ernesto Carlos" class="foto-perfil">
+  <h1 class="titulo-blog">FIGAR<span>Ó</span></h1>
+</header>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="analisis.html">Análisis</a>
+  <a href="creacion.html" class="activo">Creación</a>
+  <a href="investigacion.html">Investigación</a>
+  <a href="video.html">Video</a>
+  <a href="sobre-mi.html">Sobre mí</a>
+  <a href="encuestas/index.html">Encuestas</a>
+</nav>
+
+<div class="contenedor">
+  <p class="migas"><a href="index.html">Inicio</a> <span>›</span> <a href="creacion.html">Creación</a> <span>›</span> <span>¿Qué tal si hablamos de amor?</span></p>
+
+  <article>
+    <div class="portada-poema">
+      <img src="que-tal-si-hablamos-de-amor.png" alt="Ilustración de un padre abrazando a su hija pequeña, con un corazón rosa">
+    </div>
+
+    <div class="cuerpo-poema">
+      <span class="etiqueta">Poema narrativo</span>
+      <h1 class="titulo-poema">¿Qué tal si hablamos de amor?</h1>
+      <p class="meta-poema">Por Juan Ernesto Carlos · 28 de diciembre de 2026</p>
+
+      <div class="poema">
+        <p>No se concentró en su respiración,<br>
+        no experimentó una alogia.</p>
+
+        <p>No transfirió su conciencia,<br>
+        pero está ahí,<br>
+        pendiente a todo,<br>
+        experimentando la nada.</p>
+
+        <p>Es difícil explicar el origen de la especie humana<br>
+        y sus procesos de transformaciones,<br>
+        pero si hay algo en lo que él está seguro<br>
+        es que no podría existir un amor así<br>
+        sin la memoria,<br>
+        sin la conciencia,<br>
+        sin la experiencia de haber recibido el amor<br>
+        y canalizar esa energía<br>
+        que también es parte de un gran aprendizaje.</p>
+
+        <p>¿La pregunta no era qué somos?<br>
+        Sino, ¿en qué nos convierten?</p>
+
+        <p>¿Cómo es posible pasar tanto tiempo<br>
+        siendo un completo ignorante<br>
+        y a la vez aprender tanto<br>
+        en un período de tiempo tan corto?</p>
+
+        <p>Existen amores que nos hacen sabios,<br>
+        intelectuales,<br>
+        frágiles,<br>
+        pero a la vez ese mismo amor<br>
+        nos regresa a ese animal<br>
+        que se alzó un día en una sabana<br>
+        para proteger su vida,<br>
+        y ese instinto de supervivencia<br>
+        le generó memorias,<br>
+        y esas memorias terminaron creando el amor.</p>
+
+        <p>Ese amor que nos lleva a cometer crímenes,<br>
+        pero también a dar la vida.</p>
+
+        <p>Estuvo en su espacio en blanco<br>
+        por un tiempo que no se cronometró.</p>
+
+        <p>Entendió todo,<br>
+        de repente la vida tenía sentido,<br>
+        ya el suicidio no era una opción,<br>
+        necesitaba estar ahí,<br>
+        necesitaba estar vivo,<br>
+        y justo en ese momento se dijo:</p>
+
+        <p>¿Qué tal si hablamos de amor?</p>
+      </div>
+    </div>
+  </article>
+
+  <a href="creacion.html" class="volver">← Volver a Creación</a>
+</div>
+
+<footer>
+  <div class="redes">
+    <a href="https://www.youtube.com/@Burrolom" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://instagram.com/WFIGARO" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://x.com/Burrolom" target="_blank" rel="noopener">X</a>
+    <a href="https://facebook.com/CcFigaro" target="_blank" rel="noopener">Facebook</a>
+  </div>
+  <p class="copy">© 2026 FIGARÓ — Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
