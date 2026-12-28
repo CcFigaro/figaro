@@ -10,6 +10,7 @@
 <link rel="icon" href="favicon.jpg" type="image/jpeg">
 <link rel="apple-touch-icon" href="favicon.jpg">
 <link rel="canonical" href="https://ccfigaro.github.io/figaro/sobre-mi.html">
+<link rel="stylesheet" href="navigation.css">
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="FIGARÓ">
@@ -206,19 +207,24 @@
 <body>
 
 <header>
-  <!-- FOTO DE PERFIL · mi-foto.jpg es una imagen cuadrada de ~700x700 px (102 KB) -->
-  <img src="mi-foto.jpg" alt="Retrato de Juan Ernesto Carlos" class="foto-perfil">
+  <img src="logo-figaro.png" alt="Ilustración en blanco y negro usada como logo de FIGARÓ" class="logo-sitio">
   <h1 class="titulo-blog">FIGAR<span>Ó</span></h1>
 </header>
 
 <nav>
   <a href="index.html">Inicio</a>
+  <details class="nav-noticias">
+    <summary>Noticias</summary>
+    <div class="submenu">
+      <a href="noticias.html">Todas las noticias</a>
+      <a href="noticias.html#nacionales">Nacionales</a>
+      <a href="noticias.html#internacionales">Internacionales</a>
+    </div>
+  </details>
   <a href="analisis.html">Análisis</a>
   <a href="creacion.html">Creación</a>
-  <a href="investigacion.html">Investigación</a>
   <a href="video.html">Video</a>
   <a href="sobre-mi.html" class="activo">Sobre mí</a>
-  <a href="encuestas/index.html">Encuestas</a>
 </nav>
 
 <article class="bio-wrapper">

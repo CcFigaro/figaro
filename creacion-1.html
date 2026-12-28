@@ -10,6 +10,7 @@
 <link rel="icon" href="favicon.jpg" type="image/jpeg">
 <link rel="apple-touch-icon" href="favicon.jpg">
 <link rel="canonical" href="https://ccfigaro.github.io/figaro/creacion-1.html">
+<link rel="stylesheet" href="navigation.css">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FIGARÓ">
@@ -19,6 +20,22 @@
 <meta property="og:url" content="https://ccfigaro.github.io/figaro/creacion-1.html">
 <meta property="og:image" content="https://ccfigaro.github.io/figaro/no-se-de-donde-vengo.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "headline": "No sé de dónde vengo",
+  "genre": "Poetry",
+  "description": "Poema sobre la identidad, la memoria ancestral, el desarraigo y la reconstrucción personal.",
+  "image": "https://ccfigaro.github.io/figaro/no-se-de-donde-vengo.jpg",
+  "author": { "@type": "Person", "name": "Juan Ernesto Carlos" },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ccfigaro.github.io/figaro/creacion-1.html"
+  },
+  "inLanguage": "es"
+}
+</script>
 <style>
   :root {
     --verde: #1B3A2F; --verde-cl: #2C5A47;
@@ -68,7 +85,8 @@
   .portada-poema { background: var(--negro); text-align: center; }
   .portada-poema img {
     display: block; width: auto; max-width: 100%; height: auto;
-    max-height: 72vh; margin: 0 auto; object-fit: contain;
+    max-width: min(100%, 760px); max-height: 50vh;
+    margin: 0 auto; object-fit: contain;
   }
   .cuerpo-poema { padding: 48px 56px 56px; }
   .etiqueta {
@@ -130,18 +148,24 @@
 <body>
 
 <header>
-  <img src="mi-foto.jpg" alt="Retrato de Juan Ernesto Carlos" class="foto-perfil">
+  <img src="logo-figaro.png" alt="Ilustración en blanco y negro usada como logo de FIGARÓ" class="logo-sitio">
   <h1 class="titulo-blog">FIGAR<span>Ó</span></h1>
 </header>
 
 <nav>
   <a href="index.html">Inicio</a>
+  <details class="nav-noticias">
+    <summary>Noticias</summary>
+    <div class="submenu">
+      <a href="noticias.html">Todas las noticias</a>
+      <a href="noticias.html#nacionales">Nacionales</a>
+      <a href="noticias.html#internacionales">Internacionales</a>
+    </div>
+  </details>
   <a href="analisis.html">Análisis</a>
   <a href="creacion.html" class="activo">Creación</a>
-  <a href="investigacion.html">Investigación</a>
   <a href="video.html">Video</a>
   <a href="sobre-mi.html">Sobre mí</a>
-  <a href="encuestas/index.html">Encuestas</a>
 </nav>
 
 <div class="contenedor">

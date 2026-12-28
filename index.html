@@ -3,25 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FIGARÓ — Análisis, Creación e Investigación</title>
-<meta name="description" content="FIGARÓ: blog personal de análisis político, creación literaria e investigación. Artículos, poemas, cuentos, working papers y videos.">
+<title>FIGARÓ — Noticias, análisis y creación</title>
+<meta name="description" content="Noticias nacionales e internacionales, análisis de actualidad, creación literaria y videos en FIGARÓ.">
 <meta name="author" content="Juan Ernesto Carlos">
 <meta name="theme-color" content="#1B3A2F">
 <meta name="google-site-verification" content="JDlFCAzYQuAHmFfgxfBnpn_6IF86hM-AVGb8XEpCBrw">
 <link rel="icon" href="favicon.jpg" type="image/jpeg">
 <link rel="apple-touch-icon" href="favicon.jpg">
 <link rel="canonical" href="https://ccfigaro.github.io/figaro/">
+<link rel="stylesheet" href="navigation.css">
 
 <!-- Vista previa al compartir en WhatsApp, X o Facebook.
      El dominio ya está configurado (ccfigaro.github.io). -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FIGARÓ">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="FIGARÓ — Análisis, Creación e Investigación">
-<meta property="og:description" content="Blog personal de análisis político, creación literaria e investigación.">
+<meta property="og:title" content="FIGARÓ — Noticias, análisis y creación">
+<meta property="og:description" content="Noticias nacionales e internacionales, análisis de actualidad y creación literaria.">
 <meta property="og:url" content="https://ccfigaro.github.io/figaro/">
-<meta property="og:image" content="https://ccfigaro.github.io/figaro/mi-foto.jpg">
+<meta property="og:image" content="https://ccfigaro.github.io/figaro/logo-figaro.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "FIGARÓ",
+  "url": "https://ccfigaro.github.io/figaro/",
+  "inLanguage": "es"
+}
+</script>
 <style>
   :root {
     --verde: #1B3A2F; --verde-cl: #2C5A47;
@@ -90,6 +100,7 @@
     font-size: 18px; line-height: 1.8; color: #333;
     max-width: 720px; margin-bottom: 16px;
   }
+  .bienvenida p a { color: var(--verde); }
   .bienvenida p:last-child { margin-bottom: 0; }
 
   /* TÍTULO DE SECCIÓN */
@@ -182,7 +193,7 @@
 
   .publicacion {
     display: grid;
-    grid-template-columns: 210px 1fr;
+    grid-template-columns: 160px 1fr;
     background: var(--blanco);
     border-top: 4px solid var(--negro);
     border-bottom: 4px solid var(--verde);
@@ -195,7 +206,8 @@
     box-shadow: 0 10px 24px rgba(0,0,0,0.12);
   }
   .publicacion .miniatura-publicacion {
-    position: relative; overflow: hidden; background: #000;
+    position: relative; align-self: start; height: 180px;
+    overflow: hidden; background: #000;
   }
   .publicacion .miniatura-publicacion img {
     width: 100%; height: 100%; object-fit: cover; display: block;
@@ -262,7 +274,7 @@
     .bienvenida p { font-size: 16.5px; }
     .grid-videos { grid-template-columns: 1fr; }
     .publicacion { grid-template-columns: 1fr; }
-    .publicacion .miniatura-publicacion { max-height: 220px; }
+    .publicacion .miniatura-publicacion { height: 160px; }
     .publicacion .texto-publicacion { padding: 20px 22px; }
     .publicacion h3 { font-size: 20px; }
     .publicacion p { font-size: 14.5px; }
@@ -274,20 +286,25 @@
 
 <!-- CABECERA -->
 <header>
-  <!-- FOTO DE PERFIL · mi-foto.jpg es una imagen cuadrada de ~700x700 px (102 KB) -->
-  <img src="mi-foto.jpg" alt="Retrato de Juan Ernesto Carlos" class="foto-perfil">
+  <img src="logo-figaro.png" alt="Ilustración en blanco y negro usada como logo de FIGARÓ" class="logo-sitio">
   <p class="titulo-blog">FIGAR<span>Ó</span></p>
 </header>
 
 <!-- NAVEGACIÓN -->
 <nav aria-label="Navegación principal">
   <a href="index.html" class="activo">Inicio</a>
+  <details class="nav-noticias">
+    <summary>Noticias</summary>
+    <div class="submenu">
+      <a href="noticias.html">Todas las noticias</a>
+      <a href="noticias.html#nacionales">Nacionales</a>
+      <a href="noticias.html#internacionales">Internacionales</a>
+    </div>
+  </details>
   <a href="analisis.html">Análisis</a>
   <a href="creacion.html">Creación</a>
-  <a href="investigacion.html">Investigación</a>
   <a href="video.html">Video</a>
   <a href="sobre-mi.html">Sobre mí</a>
-  <a href="encuestas/index.html">Encuestas</a>
 </nav>
 
 <main class="contenedor">
@@ -295,9 +312,9 @@
   <!-- BIENVENIDA -->
   <section class="bienvenida">
     <span class="etiqueta">Bienvenido</span>
-    <h1>Un espacio para el <em>análisis</em>, la creación y la investigación</h1>
-    <p>Aquí reúno mi trabajo en tres frentes: la lectura crítica de la actualidad, la escritura creativa y la investigación rigurosa con fuentes y datos.</p>
-    <p>Empiezo publicando video. Los textos irán llegando poco a poco.</p>
+    <h1>Un espacio para comprender la actualidad y contar historias</h1>
+    <p>En <a href="noticias.html">Noticias</a> encontrarás información nacional e internacional con contexto y fuentes; en <a href="analisis.html">Análisis</a>, lecturas críticas de la política y la sociedad. También puedes explorar la creación literaria y los videos.</p>
+    <p>FIGARÓ reúne noticias, análisis y creación para acercarnos a los hechos con contexto y a las ideas con curiosidad.</p>
   </section>
 
   <!-- ============================================================
@@ -332,7 +349,7 @@
       </div>
     </a>
 
-    <p class="enlace-seccion">Publicado en <a href="analisis.html">Análisis</a></p>
+    <p class="enlace-seccion">Publicado en <a href="analisis.html">Análisis</a> · <a href="noticias.html">Ver Noticias</a></p>
   </div>
 
 </main>

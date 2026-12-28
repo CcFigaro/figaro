@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noticias nacionales e internacionales — FIGARÓ</title>
+<meta name="description" content="Noticias nacionales e internacionales en FIGARÓ, presentadas con contexto, fuentes consultables y claves para comprender la actualidad.">
+<meta name="author" content="Juan Ernesto Carlos">
+<meta name="theme-color" content="#1B3A2F">
+<link rel="icon" href="favicon.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="favicon.jpg">
+<link rel="canonical" href="https://ccfigaro.github.io/figaro/noticias.html">
+<link rel="stylesheet" href="navigation.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FIGARÓ">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Noticias nacionales e internacionales — FIGARÓ">
+<meta property="og:description" content="Actualidad nacional e internacional con contexto y fuentes consultables.">
+<meta property="og:url" content="https://ccfigaro.github.io/figaro/noticias.html">
+<meta property="og:image" content="https://ccfigaro.github.io/figaro/logo-figaro.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --verde: #1B3A2F; --verde-cl: #2C5A47;
+    --negro: #0A0A0A; --blanco: #FFFFFF;
+    --crema: #F5F3EE; --gris: #6B6B6B; --gris-cl: #E0E0E0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--crema); color: var(--negro); line-height: 1.6;
+  }
+  header {
+    background: var(--negro); color: var(--blanco);
+    padding: 24px 40px; display: flex; align-items: center; gap: 20px;
+  }
+  .titulo-blog {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 42px; letter-spacing: 4px; font-weight: 700;
+  }
+  .titulo-blog span { color: var(--verde-cl); }
+  nav {
+    background: var(--verde); padding: 0 40px;
+    display: flex; flex-wrap: wrap; border-bottom: 3px solid var(--negro);
+  }
+  nav > a {
+    color: var(--blanco); text-decoration: none; padding: 16px 22px;
+    font-family: sans-serif; font-size: 14px; letter-spacing: 2px;
+    text-transform: uppercase; transition: background 0.2s;
+  }
+  nav > a:hover, nav > a.activo { background: var(--negro); }
+  .contenedor { max-width: 1000px; margin: 40px auto; padding: 0 40px; }
+  main { min-height: 60vh; }
+  .introduccion, .seccion-noticias {
+    background: var(--blanco); border-top: 4px solid var(--negro);
+    padding: 38px 42px; margin-bottom: 28px;
+  }
+  .introduccion .prefijo {
+    font-family: sans-serif; font-size: 11px; letter-spacing: 4px;
+    text-transform: uppercase; color: var(--verde-cl); margin-bottom: 12px;
+  }
+  h1, h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.2; margin-bottom: 14px;
+  }
+  h1 { font-size: 40px; }
+  h2 { font-size: 30px; }
+  .introduccion p, .seccion-noticias p {
+    max-width: 760px; color: #333; font-size: 17px;
+  }
+  .seccion-noticias { scroll-margin-top: 24px; }
+  .seccion-noticias h2 { color: var(--verde); }
+  .aviso {
+    border-left: 4px solid var(--verde); padding: 18px 22px;
+    background: var(--crema); color: var(--gris);
+  }
+  footer {
+    background: var(--negro); color: var(--blanco);
+    text-align: center; padding: 36px 20px; margin-top: 60px;
+  }
+  .redes {
+    display: flex; justify-content: center; gap: 22px;
+    margin-bottom: 20px; flex-wrap: wrap;
+  }
+  .redes a {
+    color: var(--blanco); text-decoration: none; font-family: sans-serif;
+    font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+    border: 1px solid var(--verde-cl); padding: 8px 16px;
+  }
+  footer .copy { font-size: 13px; color: #999; font-family: sans-serif; }
+  @media (max-width: 800px) {
+    header { padding: 20px; gap: 14px; }
+    .titulo-blog { font-size: 30px; letter-spacing: 2px; }
+    nav { padding: 0 10px; }
+    nav > a { padding: 12px 14px; font-size: 12px; }
+    .contenedor { padding: 0 20px; }
+    .introduccion, .seccion-noticias { padding: 28px 24px; }
+    h1 { font-size: 30px; }
+    h2 { font-size: 25px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="logo-figaro.png" alt="Ilustración en blanco y negro usada como logo de FIGARÓ" class="logo-sitio">
+  <p class="titulo-blog">FIGAR<span>Ó</span></p>
+</header>
+
+<nav aria-label="Navegación principal">
+  <a href="index.html">Inicio</a>
+  <details class="nav-noticias activo">
+    <summary aria-current="page">Noticias</summary>
+    <div class="submenu">
+      <a href="noticias.html">Todas las noticias</a>
+      <a href="noticias.html#nacionales">Nacionales</a>
+      <a href="noticias.html#internacionales">Internacionales</a>
+    </div>
+  </details>
+  <a href="analisis.html">Análisis</a>
+  <a href="creacion.html">Creación</a>
+  <a href="video.html">Video</a>
+  <a href="sobre-mi.html">Sobre mí</a>
+</nav>
+
+<main class="contenedor">
+  <section class="introduccion">
+    <p class="prefijo">Actualidad · Contexto · Fuentes</p>
+    <h1>Noticias nacionales e internacionales</h1>
+    <p>Una selección de acontecimientos explicados con contexto y referencias consultables. Cada noticia incluirá su fecha, fuentes y los datos necesarios para que puedas revisar la información.</p>
+  </section>
+
+  <section class="seccion-noticias" id="nacionales" aria-labelledby="titulo-nacionales">
+    <h2 id="titulo-nacionales">Noticias nacionales</h2>
+    <p class="aviso">Esta sección está en preparación. Las publicaciones se organizarán con fecha, resumen, contexto y enlaces a sus fuentes.</p>
+  </section>
+
+  <section class="seccion-noticias" id="internacionales" aria-labelledby="titulo-internacionales">
+    <h2 id="titulo-internacionales">Noticias internacionales</h2>
+    <p class="aviso">Esta sección está en preparación. Las publicaciones se organizarán con fecha, resumen, contexto y enlaces a sus fuentes.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="redes">
+    <a href="https://www.youtube.com/@Burrolom" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://instagram.com/WFIGARO" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://x.com/Burrolom" target="_blank" rel="noopener">X</a>
+    <a href="https://facebook.com/CcFigaro" target="_blank" rel="noopener">Facebook</a>
+  </div>
+  <p class="copy">© 2026 FIGARÓ — Todos los derechos reservados</p>
+</footer>
+</body>
+</html>

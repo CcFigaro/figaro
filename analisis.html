@@ -10,6 +10,7 @@
 <link rel="icon" href="favicon.jpg" type="image/jpeg">
 <link rel="apple-touch-icon" href="favicon.jpg">
 <link rel="canonical" href="https://ccfigaro.github.io/figaro/analisis.html">
+<link rel="stylesheet" href="navigation.css">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FIGARÓ">
@@ -17,7 +18,7 @@
 <meta property="og:title" content="Análisis — FIGARÓ">
 <meta property="og:description" content="Lecturas críticas de la actualidad con contexto y datos.">
 <meta property="og:url" content="https://ccfigaro.github.io/figaro/analisis.html">
-<meta property="og:image" content="https://ccfigaro.github.io/figaro/mi-foto.jpg">
+<meta property="og:image" content="https://ccfigaro.github.io/figaro/logo-figaro.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   :root {
@@ -124,11 +125,12 @@
   /* Tarjeta con imagen de portada */
   .analisis.con-imagen {
     padding: 0; display: grid;
-    grid-template-columns: 300px 1fr;
+    grid-template-columns: 220px 1fr;
     overflow: hidden;
   }
   .analisis.con-imagen .miniatura-analisis {
-    position: relative; overflow: hidden; min-height: 100%;
+    position: relative; align-self: start; height: 180px;
+    min-height: 0; overflow: hidden;
   }
   .analisis.con-imagen .miniatura-analisis img {
     width: 100%; height: 100%; object-fit: cover; display: block;
@@ -183,7 +185,7 @@
     .analisis { padding: 22px 22px; }
     .analisis h2 { font-size: 21px; }
     .analisis.con-imagen { grid-template-columns: 1fr; padding: 0; }
-    .analisis.con-imagen .miniatura-analisis { min-height: 200px; }
+    .analisis.con-imagen .miniatura-analisis { height: 160px; }
     .analisis.con-imagen .contenido-analisis { padding: 22px 22px; }
     .aviso { padding: 32px 22px; }
   }
@@ -192,19 +194,24 @@
 <body>
 
 <header>
-  <!-- FOTO DE PERFIL · mi-foto.jpg es una imagen cuadrada de ~700x700 px (102 KB) -->
-  <img src="mi-foto.jpg" alt="Retrato de Juan Ernesto Carlos" class="foto-perfil">
+  <img src="logo-figaro.png" alt="Ilustración en blanco y negro usada como logo de FIGARÓ" class="logo-sitio">
   <h1 class="titulo-blog">FIGAR<span>Ó</span></h1>
 </header>
 
 <nav>
   <a href="index.html">Inicio</a>
+  <details class="nav-noticias">
+    <summary>Noticias</summary>
+    <div class="submenu">
+      <a href="noticias.html">Todas las noticias</a>
+      <a href="noticias.html#nacionales">Nacionales</a>
+      <a href="noticias.html#internacionales">Internacionales</a>
+    </div>
+  </details>
   <a href="analisis.html" class="activo">Análisis</a>
   <a href="creacion.html">Creación</a>
-  <a href="investigacion.html">Investigación</a>
   <a href="video.html">Video</a>
   <a href="sobre-mi.html">Sobre mí</a>
-  <a href="encuestas/index.html">Encuestas</a>
 </nav>
 
 <div class="contenedor">

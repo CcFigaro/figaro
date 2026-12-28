@@ -10,6 +10,7 @@
 <link rel="icon" href="favicon.jpg" type="image/jpeg">
 <link rel="apple-touch-icon" href="favicon.jpg">
 <link rel="canonical" href="https://ccfigaro.github.io/figaro/analisis-1.html">
+<link rel="stylesheet" href="navigation.css">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="FIGARÓ">
@@ -19,6 +20,21 @@
 <meta property="og:url" content="https://ccfigaro.github.io/figaro/analisis-1.html">
 <meta property="og:image" content="https://ccfigaro.github.io/figaro/analisis-autoconcepto-portada.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "El impacto de las redes sociales en la formación del autoconcepto",
+  "description": "Artículo sobre cómo las redes sociales influyen en el autoconcepto: validación social, comparación, estándares de belleza y construcción de la identidad.",
+  "image": "https://ccfigaro.github.io/figaro/analisis-autoconcepto-portada.jpg",
+  "author": { "@type": "Person", "name": "Juan Ernesto Carlos" },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ccfigaro.github.io/figaro/analisis-1.html"
+  },
+  "inLanguage": "es"
+}
+</script>
 <style>
   :root {
     --verde: #1B3A2F; --verde-cl: #2C5A47;
@@ -72,8 +88,11 @@
     margin: 24px 0 60px;
     overflow: hidden;
   }
-  .portada-articulo { width: 100 %; display: block; }
-  .portada-articulo img { width: 100 %; height: auto; display: block; }
+  .portada-articulo { display: block; background: var(--negro); }
+  .portada-articulo img {
+    display: block; width: 100%; max-width: 760px; max-height: 420px;
+    height: auto; object-fit: contain; margin: 0 auto;
+  }
 
   .cuerpo-articulo { padding: 48px 56px 56px; }
 
@@ -273,18 +292,24 @@
 <body>
 
 <header>
-  <img src="mi-foto.jpg" alt="Retrato de Juan Ernesto Carlos" class="foto-perfil">
+  <img src="logo-figaro.png" alt="Ilustración en blanco y negro usada como logo de FIGARÓ" class="logo-sitio">
   <h1 class="titulo-blog">FIGAR<span>Ó</span></h1>
 </header>
 
 <nav>
   <a href="index.html">Inicio</a>
+  <details class="nav-noticias">
+    <summary>Noticias</summary>
+    <div class="submenu">
+      <a href="noticias.html">Todas las noticias</a>
+      <a href="noticias.html#nacionales">Nacionales</a>
+      <a href="noticias.html#internacionales">Internacionales</a>
+    </div>
+  </details>
   <a href="analisis.html" class="activo">Análisis</a>
   <a href="creacion.html">Creación</a>
-  <a href="investigacion.html">Investigación</a>
   <a href="video.html">Video</a>
   <a href="sobre-mi.html">Sobre mí</a>
-  <a href="encuestas/index.html">Encuestas</a>
 </nav>
 
 <div class="contenedor">
